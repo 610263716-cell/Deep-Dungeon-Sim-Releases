@@ -1,60 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "latest_content_version": "0.1.4",
-  "latest_shell_version": "0.1.2",
-  "min_shell_version": "0.1.2",
-  "released_at": "2026-12-25T16:49:51+08:00",
-  "release_notes": "新增 180F 丹代恩索涅内置背景音乐（循环播放，开战/暂停/结束自动渐变），新增教练台 ♪BGM 快捷开关与设置页开关。",
+  "latest_content_version": "0.1.5",
+  "latest_shell_version": "0.1.5",
+  "min_shell_version": "0.1.5",
+  "released_at": "2026-12-25T17:36:03+08:00",
+  "release_notes": "v0.1.5 整包换壳更新：1. 新增 Lv.60 死宫料理系统（裸血 9560 / NQ 10405 / HQ 10617，常用预设+自由副属性2选2，按官方 7.0 LevelMod 公式联动暴直信技速咏速与持续药/超级药/80%陨石线）；2. 深度重烘主角/180F Boss/梦魔三模型骨骼动画（新增热冲击连射/钻头重炮/Boss平A挥爪/咆哮蓄力循环/梦魔独立左右臂施法），新增猫尾物理/盯防转头/后坐力/落地缓冲/受击反馈；3. 启动器放开 10MB 自动下载限制（发现更新自动开始下载并保留取消与浏览器手动下载兜底），新增局内更新弹窗与一键跳转更新界面。",
   "shell_package": {
-    "version": "0.1.2",
-    "filename": "Deep-Dungeon-Sim-v0.1.2-win64.exe",
-    "size": 145084680,
-    "sha256": "23a33b3cf0daa298c856b5753b092e4d77558678e86e4dfe196271fd3a10cdc6",
+    "version": "0.1.5",
+    "filename": "Deep-Dungeon-Sim-v0.1.5-win64.exe",
+    "size": 159253784,
+    "sha256": "e840e04743f63e9f684b0fea382cb2657c87cf34145060c3c1332e8821915f00",
     "urls": [
-      "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.2/Deep-Dungeon-Sim-v0.1.2-win64.exe",
-      "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.2/Deep-Dungeon-Sim-v0.1.2-win64.exe",
-      "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.2/Deep-Dungeon-Sim-v0.1.2-win64.exe",
-      "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.2/Deep-Dungeon-Sim-v0.1.2-win64.exe",
-      "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.2/Deep-Dungeon-Sim-v0.1.2-win64.exe"
+      "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.5/Deep-Dungeon-Sim-v0.1.5-win64.exe",
+      "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.5/Deep-Dungeon-Sim-v0.1.5-win64.exe",
+      "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.5/Deep-Dungeon-Sim-v0.1.5-win64.exe",
+      "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.5/Deep-Dungeon-Sim-v0.1.5-win64.exe",
+      "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.5/Deep-Dungeon-Sim-v0.1.5-win64.exe"
     ]
   },
-  "patches": [
-    {
-      "id": "patch_0.1.3",
-      "version": "0.1.3",
-      "min_shell_version": "0.1.2",
-      "max_shell_version": "",
-      "kind": "core",
-      "title": "180F 实机手感、血条修复与分辨率支持",
-      "size": 234332,
-      "sha256": "2a9a23bcd4b810665511cc696e2ece172b90af5ce363bc7b8843cbe874facbd9",
-      "filename": "patch_v0.1.3.pck",
-      "urls": [
-        "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.3/patch_v0.1.3.pck",
-        "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.3/patch_v0.1.3.pck",
-        "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.3/patch_v0.1.3.pck",
-        "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.3/patch_v0.1.3.pck",
-        "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.3/patch_v0.1.3.pck"
-      ]
-    },
-    {
-      "id": "patch_0.1.4",
-      "version": "0.1.4",
-      "min_shell_version": "0.1.2",
-      "max_shell_version": "",
-      "kind": "core",
-      "title": "新增 180F 背景音乐与快捷开关",
-      "size": 14195556,
-      "sha256": "1bf0721c0e044dbdfe645785ee8bfe0f24fa347cefde230fc6222ce55ba23d47",
-      "filename": "patch_v0.1.4.pck",
-      "urls": [
-        "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.4/patch_v0.1.4.pck",
-        "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.4/patch_v0.1.4.pck",
-        "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.4/patch_v0.1.4.pck",
-        "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.4/patch_v0.1.4.pck",
-        "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.4/patch_v0.1.4.pck"
-      ]
-    }
-  ]
+  "patches": []
 }
