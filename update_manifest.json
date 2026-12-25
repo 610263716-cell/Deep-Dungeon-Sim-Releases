@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "channel": "stable",
+  "latest_content_version": "0.1.0",
+  "latest_shell_version": "0.1.0",
+  "min_shell_version": "0.1.0",
+  "released_at": "2026-12-25T14:25:23+08:00",
+  "release_notes": "v0.1.0 初始发布：180F 丹代恩索涅单刷练习器（机工士 Lv.60 + 3D地板路线 + AI示范 + 倒带复盘 + 国内外双栈混合自动更新）",
+  "shell_package": {
+    "version": "0.1.0",
+    "filename": "Deep-Dungeon-Sim-v0.1.0-win64.exe",
+    "size": 144794728,
+    "sha256": "3b1d359e3ba131750ba9479ebb0d1181e204a1cd958a577374071ef81c0df7cd",
+    "urls": [
+      "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.0/Deep-Dungeon-Sim-v0.1.0-win64.exe",
+      "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.0/Deep-Dungeon-Sim-v0.1.0-win64.exe",
+      "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.0/Deep-Dungeon-Sim-v0.1.0-win64.exe",
+      "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.0/Deep-Dungeon-Sim-v0.1.0-win64.exe",
+      "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.0/Deep-Dungeon-Sim-v0.1.0-win64.exe"
+    ]
+  },
+  "patches": []
+}
