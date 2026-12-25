@@ -1,42 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "latest_content_version": "0.1.1",
-  "latest_shell_version": "0.1.0",
-  "min_shell_version": "0.1.0",
-  "released_at": "2026-12-25T15:08:30+08:00",
-  "release_notes": "1. 实装 FF14 7.0 官方技速/咏速/急速与 LevelMod 公式及设置页（含动态悬浮窗精确到0.01s、施法后0.10s后摇、自动攻击倍率）；2. 修复 15% 黄道陨石仅正面平A；3. 统一 Shift 与热键栏疾跑（脱战20s/进战10s，脱战开疾跑进战不截断）；4. 实装官方 0.50s 技能预输入队列、3s 服务器心跳自然回血、攻击自动面向目标；5. 校准龙卷风大漩涡快读条为 1.3s。",
+  "latest_content_version": "0.1.2",
+  "latest_shell_version": "0.1.2",
+  "min_shell_version": "0.1.2",
+  "released_at": "2026-12-25T15:32:15+08:00",
+  "release_notes": "v0.1.2 引擎壳更新：1. 嵌入 FF14 官方深层迷宫蓝银徽章 .ico 应用图标与窗口图标；2. 内置 v0.1.1 全部 180F 技速/咏速/急速公式与 6 项实机手感优化，作为后续增量补丁的新基准版本。",
   "shell_package": {
-    "version": "0.1.0",
-    "filename": "Deep-Dungeon-Sim-v0.1.0-win64.exe",
-    "size": 144794728,
-    "sha256": "3b1d359e3ba131750ba9479ebb0d1181e204a1cd958a577374071ef81c0df7cd",
+    "version": "0.1.2",
+    "filename": "Deep-Dungeon-Sim-v0.1.2-win64.exe",
+    "size": 145084680,
+    "sha256": "23a33b3cf0daa298c856b5753b092e4d77558678e86e4dfe196271fd3a10cdc6",
     "urls": [
-      "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.0/Deep-Dungeon-Sim-v0.1.0-win64.exe",
-      "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.0/Deep-Dungeon-Sim-v0.1.0-win64.exe",
-      "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.0/Deep-Dungeon-Sim-v0.1.0-win64.exe",
-      "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.0/Deep-Dungeon-Sim-v0.1.0-win64.exe",
-      "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.0/Deep-Dungeon-Sim-v0.1.0-win64.exe"
+      "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.2/Deep-Dungeon-Sim-v0.1.2-win64.exe",
+      "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.2/Deep-Dungeon-Sim-v0.1.2-win64.exe",
+      "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.2/Deep-Dungeon-Sim-v0.1.2-win64.exe",
+      "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.2/Deep-Dungeon-Sim-v0.1.2-win64.exe",
+      "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.2/Deep-Dungeon-Sim-v0.1.2-win64.exe"
     ]
   },
-  "patches": [
-    {
-      "id": "patch_0.1.1",
-      "version": "0.1.1",
-      "min_shell_version": "0.1.0",
-      "max_shell_version": "",
-      "kind": "core",
-      "title": "180F 技速/咏速公式与6项手感还原",
-      "size": 173364,
-      "sha256": "7e11537efa19669a005fbeb4c858f49cde540ff251730ae6d1ce28375efcdeac",
-      "filename": "patch_v0.1.1.pck",
-      "urls": [
-        "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.1/patch_v0.1.1.pck",
-        "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.1/patch_v0.1.1.pck",
-        "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.1/patch_v0.1.1.pck",
-        "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.1/patch_v0.1.1.pck",
-        "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.1/patch_v0.1.1.pck"
-      ]
-    }
-  ]
+  "patches": []
 }
