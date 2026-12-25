@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "latest_content_version": "0.1.0",
+  "latest_content_version": "0.1.1",
   "latest_shell_version": "0.1.0",
   "min_shell_version": "0.1.0",
-  "released_at": "2026-12-25T14:25:23+08:00",
-  "release_notes": "v0.1.0 初始发布：180F 丹代恩索涅单刷练习器（机工士 Lv.60 + 3D地板路线 + AI示范 + 倒带复盘 + 国内外双栈混合自动更新）",
+  "released_at": "2026-12-25T15:08:30+08:00",
+  "release_notes": "1. 实装 FF14 7.0 官方技速/咏速/急速与 LevelMod 公式及设置页（含动态悬浮窗精确到0.01s、施法后0.10s后摇、自动攻击倍率）；2. 修复 15% 黄道陨石仅正面平A；3. 统一 Shift 与热键栏疾跑（脱战20s/进战10s，脱战开疾跑进战不截断）；4. 实装官方 0.50s 技能预输入队列、3s 服务器心跳自然回血、攻击自动面向目标；5. 校准龙卷风大漩涡快读条为 1.3s。",
   "shell_package": {
     "version": "0.1.0",
     "filename": "Deep-Dungeon-Sim-v0.1.0-win64.exe",
@@ -19,5 +19,24 @@
       "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.0/Deep-Dungeon-Sim-v0.1.0-win64.exe"
     ]
   },
-  "patches": []
+  "patches": [
+    {
+      "id": "patch_0.1.1",
+      "version": "0.1.1",
+      "min_shell_version": "0.1.0",
+      "max_shell_version": "",
+      "kind": "core",
+      "title": "180F 技速/咏速公式与6项手感还原",
+      "size": 173364,
+      "sha256": "7e11537efa19669a005fbeb4c858f49cde540ff251730ae6d1ce28375efcdeac",
+      "filename": "patch_v0.1.1.pck",
+      "urls": [
+        "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.1/patch_v0.1.1.pck",
+        "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.1/patch_v0.1.1.pck",
+        "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.1/patch_v0.1.1.pck",
+        "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.1/patch_v0.1.1.pck",
+        "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.1/patch_v0.1.1.pck"
+      ]
+    }
+  ]
 }
