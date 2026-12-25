@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "latest_content_version": "0.1.3",
+  "latest_content_version": "0.1.4",
   "latest_shell_version": "0.1.2",
   "min_shell_version": "0.1.2",
-  "released_at": "2026-12-25T16:09:39+08:00",
-  "release_notes": "v0.1.3 增量更新：1. 修复 Tab 误取消 Boss 血条、宽屏 UI 自适应与实战地板信标遮挡；2. 新增显示模式（窗口/无边框/全屏）与多分辨率切换；3. 修复 P 键暂停漏停 Boss AI；4. 还原持续恢复药独立 15s CD 与 HQ 超级恢复药/爆发药共享常规药水 CD 及 1.0s 硬直；5. 还原 FF14 原版黄圈闪烁、快照延迟与大漩涡 0.85s 引导锁点；6. 新增野火手动提前引爆、C 键一键解梦魔、龙卷风倒计时与分层色阶、3 项生存提示音、切片4 随机高压残局及结算硬指标。",
+  "released_at": "2026-12-25T16:49:51+08:00",
+  "release_notes": "新增 180F 丹代恩索涅内置背景音乐（循环播放，开战/暂停/结束自动渐变），新增教练台 ♪BGM 快捷开关与设置页开关。",
   "shell_package": {
     "version": "0.1.2",
     "filename": "Deep-Dungeon-Sim-v0.1.2-win64.exe",
@@ -36,6 +36,24 @@
         "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.3/patch_v0.1.3.pck",
         "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.3/patch_v0.1.3.pck",
         "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.3/patch_v0.1.3.pck"
+      ]
+    },
+    {
+      "id": "patch_0.1.4",
+      "version": "0.1.4",
+      "min_shell_version": "0.1.2",
+      "max_shell_version": "",
+      "kind": "core",
+      "title": "新增 180F 背景音乐与快捷开关",
+      "size": 14195556,
+      "sha256": "1bf0721c0e044dbdfe645785ee8bfe0f24fa347cefde230fc6222ce55ba23d47",
+      "filename": "patch_v0.1.4.pck",
+      "urls": [
+        "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.4/patch_v0.1.4.pck",
+        "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.4/patch_v0.1.4.pck",
+        "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.4/patch_v0.1.4.pck",
+        "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.4/patch_v0.1.4.pck",
+        "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.4/patch_v0.1.4.pck"
       ]
     }
   ]
