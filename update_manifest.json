@@ -1,60 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "latest_content_version": "0.1.7",
-  "latest_shell_version": "0.1.5",
-  "min_shell_version": "0.1.5",
-  "released_at": "2026-12-26T21:51:54+08:00",
-  "release_notes": "v0.1.7 增量热更：1. 1:1 复刻死宫魔陶器原版 .tmb/.avfx 时间轴与 3D 碎壶/生效特效（C125 隐武、0.9333s 碎壶、1.000s 生效、C094 变身淡出淡入，移除跳捏 1.60x 加速）；2. 内置 106 骨骼 47 动作原版机工士模型，补全三段跳/侧移/转身/拔收武/Lv.60 上下半身动态混合/死亡与喝药动作；3. 修复使用魔陶器瞬间画面卡顿（去除 17 份独立 CD 着色器编译、启动预载 AVFX 与 GPU 着色器预热）。",
+  "latest_content_version": "0.1.8",
+  "latest_shell_version": "0.1.8",
+  "min_shell_version": "0.1.8",
+  "released_at": "2026-12-26T23:37:40+08:00",
+  "release_notes": "v0.1.8 整包换壳修复：1. 修复 v0.1.5 旧壳挂载 v0.1.7 补丁因新增全局类与 ConfigManager 字段导致的启动灰屏；2. 完整内置 1:1 原版 180F 竞技场/模型/47动作护月猫男默认机工/16魔陶器 AVFX+TMB 与着色器预热；3. 修复退出时静态着色器/贴图缓存未释放问题并移除 136MB 早期混元3D遗留模型，整包更轻更快。",
   "shell_package": {
-    "version": "0.1.5",
-    "filename": "Deep-Dungeon-Sim-v0.1.5-win64.exe",
-    "size": 159253784,
-    "sha256": "e840e04743f63e9f684b0fea382cb2657c87cf34145060c3c1332e8821915f00",
+    "version": "0.1.8",
+    "filename": "Deep-Dungeon-Sim-v0.1.8-win64.exe",
+    "size": 162990400,
+    "sha256": "f830bfcc3e5030ced519bee9b847d1b0695ba1f56e42fd910c7592d58a31a4a8",
     "urls": [
-      "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.5/Deep-Dungeon-Sim-v0.1.5-win64.exe",
-      "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.5/Deep-Dungeon-Sim-v0.1.5-win64.exe",
-      "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.5/Deep-Dungeon-Sim-v0.1.5-win64.exe",
-      "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.5/Deep-Dungeon-Sim-v0.1.5-win64.exe",
-      "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.5/Deep-Dungeon-Sim-v0.1.5-win64.exe"
+      "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.8/Deep-Dungeon-Sim-v0.1.8-win64.exe",
+      "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.8/Deep-Dungeon-Sim-v0.1.8-win64.exe",
+      "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.8/Deep-Dungeon-Sim-v0.1.8-win64.exe",
+      "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.8/Deep-Dungeon-Sim-v0.1.8-win64.exe",
+      "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.8/Deep-Dungeon-Sim-v0.1.8-win64.exe"
     ]
   },
-  "patches": [
-    {
-      "id": "patch_0.1.6",
-      "version": "0.1.6",
-      "min_shell_version": "0.1.5",
-      "max_shell_version": "",
-      "kind": "core",
-      "title": "修复药水共CD与AI路线",
-      "size": 261484,
-      "sha256": "c727ee200445fb625e17a770bcf3cc8263389d0551b62a123d997943fda5247d",
-      "filename": "patch_v0.1.6.pck",
-      "urls": [
-        "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.6/patch_v0.1.6.pck",
-        "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.6/patch_v0.1.6.pck",
-        "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.6/patch_v0.1.6.pck",
-        "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.6/patch_v0.1.6.pck",
-        "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.6/patch_v0.1.6.pck"
-      ]
-    },
-    {
-      "id": "patch_0.1.7",
-      "version": "0.1.7",
-      "min_shell_version": "0.1.5",
-      "max_shell_version": "",
-      "kind": "core",
-      "title": "1:1原版魔陶器与全动作升级及卡顿优化",
-      "size": 137766188,
-      "sha256": "70ea32f8ad09bb64000cb2338d2803ea977a3966eec00f3a3a055f28976cb494",
-      "filename": "patch_v0.1.7.pck",
-      "urls": [
-        "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.7/patch_v0.1.7.pck",
-        "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.7/patch_v0.1.7.pck",
-        "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.7/patch_v0.1.7.pck",
-        "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.7/patch_v0.1.7.pck",
-        "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.7/patch_v0.1.7.pck"
-      ]
-    }
-  ]
+  "patches": []
 }
