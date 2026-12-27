@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "latest_content_version": "0.2.0",
+  "latest_content_version": "0.2.1",
   "latest_shell_version": "0.2.0",
   "min_shell_version": "0.2.0",
-  "released_at": "2026-12-27T23:31:45+08:00",
-  "release_notes": "v0.2.0 整包换壳更新（升级 1600x900 高清原版画布，自动替换旧壳）：1. 全面还原 FFXIV 7.0 1:1 界面体系（官方 BMFont 字体、目标栏/自身血蓝条 8:1 原版厚度、HUD Layout 布局编辑、深宫入口与评分流、物品栏 BAG 秘药/料理/爆发药、技能列表 列表/连击树双视图、自定义头顶昵称与右下主菜单微图标）；2. 新增原版 USER MACROS 用户宏与完整宏指令引擎（/ac /micon /statusoff /wait /e 等 + 热键栏齿轮徽章与实时冷却同步）；3. 浮动窗口全部改为非模态，打开背包/宏/技能/设置时可自由移动、转视角与按热键栏；4. 修复 180F 丹代恩索涅头顶名字与金色箭头埋在模型内的问题并重做原版双环发光地面目标圈；5. 对照国服 7.x sqpack 二进制实机校验 60 级同步战士数值与特性（重劈 150、凶残裂 250、暴风斩/碎 380、地毁人亡 180、+99/+99 HP 15332、坦克精通+御敌护甲减伤、严格按等级解锁 66/74/78/94/98 特性）。",
+  "released_at": "2026-12-27T23:46:31+08:00",
+  "release_notes": "依据 FFXIV 原版 behemoth_mirstorm_c0m / t0m / m0042sp_02c0m AVFX 完整重做 180F 丹代恩索涅大漩涡与巨漩涡特效：采用原版三层螺旋肋状 3D 网格与深炭灰双层 UV 扰动烟雾着色，替换为原版石片/碎石飞舞与暗色地面扬尘，移除虚假品红底圈与青蓝发光，并将巨漩涡预警圈还原为原版橙色圆圈。",
   "shell_package": {
     "version": "0.2.0",
     "filename": "Deep-Dungeon-Sim-v0.2.0-win64.exe",
@@ -19,5 +19,24 @@
       "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.2.0/Deep-Dungeon-Sim-v0.2.0-win64.exe"
     ]
   },
-  "patches": []
+  "patches": [
+    {
+      "id": "patch_0.2.1",
+      "version": "0.2.1",
+      "min_shell_version": "0.2.0",
+      "max_shell_version": "",
+      "kind": "core",
+      "title": "180F 大漩涡特效 1:1 原版还原",
+      "size": 112680,
+      "sha256": "7fd9fe20f5bb0159c4634666a6a12efbd49c7d359d4587181bc47243720f5f01",
+      "filename": "patch_v0.2.1.pck",
+      "urls": [
+        "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.2.1/patch_v0.2.1.pck",
+        "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.2.1/patch_v0.2.1.pck",
+        "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.2.1/patch_v0.2.1.pck",
+        "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.2.1/patch_v0.2.1.pck",
+        "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.2.1/patch_v0.2.1.pck"
+      ]
+    }
+  ]
 }
