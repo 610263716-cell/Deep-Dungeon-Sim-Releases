@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "latest_content_version": "0.1.8",
+  "latest_content_version": "0.1.9",
   "latest_shell_version": "0.1.8",
   "min_shell_version": "0.1.8",
-  "released_at": "2026-12-26T23:37:40+08:00",
-  "release_notes": "v0.1.8 整包换壳修复：1. 修复 v0.1.5 旧壳挂载 v0.1.7 补丁因新增全局类与 ConfigManager 字段导致的启动灰屏；2. 完整内置 1:1 原版 180F 竞技场/模型/47动作护月猫男默认机工/16魔陶器 AVFX+TMB 与着色器预热；3. 修复退出时静态着色器/贴图缓存未释放问题并移除 136MB 早期混元3D遗留模型，整包更轻更快。",
+  "released_at": "2026-12-27T12:58:59+08:00",
+  "release_notes": "v0.1.9 增量更新（兼容 v0.1.8 壳免重装）：1. M1/M2 实机硬核模式、统一3.0s Server Tick、44枚官方状态盾牌、严格锁定变身期间吃药与职业技能、修复曼提克/梦魔/基路伯1.0x原版体型；2. M3-A 主角三层解耦（6套精选染色预设+5把独立机工枪+跨种族动作重定向+角色衣柜Tab6）；3. M3-B 原版.scd Ogg立体声BGM管线与多曲目选曲器，修正180F丹代恩索涅默认BGM为《逆袭的咆哮》(Revenge Twofold)；4. M3-C 完整落地60级战士(WAR)：4把深宫发光双手战斧、37动作共享动作库、官方兽魂量谱ULD、22枚技能图标、11枚状态盾牌、18条原版音效、完整21招技能机制（含死斗硬抗80%黄道陨石保底1HP）及AI示范大脑。",
   "shell_package": {
     "version": "0.1.8",
     "filename": "Deep-Dungeon-Sim-v0.1.8-win64.exe",
@@ -19,5 +19,24 @@
       "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.8/Deep-Dungeon-Sim-v0.1.8-win64.exe"
     ]
   },
-  "patches": []
+  "patches": [
+    {
+      "id": "patch_0.1.9",
+      "version": "0.1.9",
+      "min_shell_version": "0.1.8",
+      "max_shell_version": "",
+      "kind": "core",
+      "title": "M1-M3 完整更新：实机拟真/角色衣柜/原版BGM/Lv.60战士",
+      "size": 152049328,
+      "sha256": "4762a1a0434bf36ff3e45738bfec51f8daaebc10acccd3d1ddd8ee1bea4e411a",
+      "filename": "patch_v0.1.9.pck",
+      "urls": [
+        "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.9/patch_v0.1.9.pck",
+        "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.9/patch_v0.1.9.pck",
+        "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.9/patch_v0.1.9.pck",
+        "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.9/patch_v0.1.9.pck",
+        "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.9/patch_v0.1.9.pck"
+      ]
+    }
+  ]
 }
