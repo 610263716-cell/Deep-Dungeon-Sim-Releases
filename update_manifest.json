@@ -1,42 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "latest_content_version": "0.1.9",
-  "latest_shell_version": "0.1.8",
-  "min_shell_version": "0.1.8",
-  "released_at": "2026-12-27T12:58:59+08:00",
-  "release_notes": "v0.1.9 增量更新（兼容 v0.1.8 壳免重装）：1. M1/M2 实机硬核模式、统一3.0s Server Tick、44枚官方状态盾牌、严格锁定变身期间吃药与职业技能、修复曼提克/梦魔/基路伯1.0x原版体型；2. M3-A 主角三层解耦（6套精选染色预设+5把独立机工枪+跨种族动作重定向+角色衣柜Tab6）；3. M3-B 原版.scd Ogg立体声BGM管线与多曲目选曲器，修正180F丹代恩索涅默认BGM为《逆袭的咆哮》(Revenge Twofold)；4. M3-C 完整落地60级战士(WAR)：4把深宫发光双手战斧、37动作共享动作库、官方兽魂量谱ULD、22枚技能图标、11枚状态盾牌、18条原版音效、完整21招技能机制（含死斗硬抗80%黄道陨石保底1HP）及AI示范大脑。",
+  "latest_content_version": "0.2.0",
+  "latest_shell_version": "0.2.0",
+  "min_shell_version": "0.2.0",
+  "released_at": "2026-12-27T23:31:45+08:00",
+  "release_notes": "v0.2.0 整包换壳更新（升级 1600x900 高清原版画布，自动替换旧壳）：1. 全面还原 FFXIV 7.0 1:1 界面体系（官方 BMFont 字体、目标栏/自身血蓝条 8:1 原版厚度、HUD Layout 布局编辑、深宫入口与评分流、物品栏 BAG 秘药/料理/爆发药、技能列表 列表/连击树双视图、自定义头顶昵称与右下主菜单微图标）；2. 新增原版 USER MACROS 用户宏与完整宏指令引擎（/ac /micon /statusoff /wait /e 等 + 热键栏齿轮徽章与实时冷却同步）；3. 浮动窗口全部改为非模态，打开背包/宏/技能/设置时可自由移动、转视角与按热键栏；4. 修复 180F 丹代恩索涅头顶名字与金色箭头埋在模型内的问题并重做原版双环发光地面目标圈；5. 对照国服 7.x sqpack 二进制实机校验 60 级同步战士数值与特性（重劈 150、凶残裂 250、暴风斩/碎 380、地毁人亡 180、+99/+99 HP 15332、坦克精通+御敌护甲减伤、严格按等级解锁 66/74/78/94/98 特性）。",
   "shell_package": {
-    "version": "0.1.8",
-    "filename": "Deep-Dungeon-Sim-v0.1.8-win64.exe",
-    "size": 162990400,
-    "sha256": "f830bfcc3e5030ced519bee9b847d1b0695ba1f56e42fd910c7592d58a31a4a8",
+    "version": "0.2.0",
+    "filename": "Deep-Dungeon-Sim-v0.2.0-win64.exe",
+    "size": 284645840,
+    "sha256": "12d73a4aa3893984e5e37028ffabb511e3012c1b487a4021f0afc5e72e2d4472",
     "urls": [
-      "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.8/Deep-Dungeon-Sim-v0.1.8-win64.exe",
-      "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.8/Deep-Dungeon-Sim-v0.1.8-win64.exe",
-      "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.8/Deep-Dungeon-Sim-v0.1.8-win64.exe",
-      "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.8/Deep-Dungeon-Sim-v0.1.8-win64.exe",
-      "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.8/Deep-Dungeon-Sim-v0.1.8-win64.exe"
+      "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.2.0/Deep-Dungeon-Sim-v0.2.0-win64.exe",
+      "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.2.0/Deep-Dungeon-Sim-v0.2.0-win64.exe",
+      "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.2.0/Deep-Dungeon-Sim-v0.2.0-win64.exe",
+      "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.2.0/Deep-Dungeon-Sim-v0.2.0-win64.exe",
+      "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.2.0/Deep-Dungeon-Sim-v0.2.0-win64.exe"
     ]
   },
-  "patches": [
-    {
-      "id": "patch_0.1.9",
-      "version": "0.1.9",
-      "min_shell_version": "0.1.8",
-      "max_shell_version": "",
-      "kind": "core",
-      "title": "M1-M3 完整更新：实机拟真/角色衣柜/原版BGM/Lv.60战士",
-      "size": 152049328,
-      "sha256": "4762a1a0434bf36ff3e45738bfec51f8daaebc10acccd3d1ddd8ee1bea4e411a",
-      "filename": "patch_v0.1.9.pck",
-      "urls": [
-        "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.9/patch_v0.1.9.pck",
-        "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.9/patch_v0.1.9.pck",
-        "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.9/patch_v0.1.9.pck",
-        "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.9/patch_v0.1.9.pck",
-        "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.1.9/patch_v0.1.9.pck"
-      ]
-    }
-  ]
+  "patches": []
 }
