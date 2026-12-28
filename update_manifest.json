@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "latest_content_version": "0.3.0",
+  "latest_content_version": "0.3.1",
   "latest_shell_version": "0.3.0",
   "min_shell_version": "0.3.0",
-  "released_at": "2026-12-28T19:45:03+08:00",
-  "release_notes": "v0.3.0 整包换壳与瘦身：升级 180F 代价栅格 AI 寻路与 Lv.60 机工/战士单刷循环大脑；落地 M4 多目标战斗底座与 HUD、楼层效果/恶灵诅咒/完整魔陶器规则、180F 深度战斗复盘、官方 11 项积分结算引擎、5x5(21房)随机楼层生成器与 2D 探索器；新增 190F 爆弹教父数据配置与纯逻辑求解器；清理旧版废弃模型与合成音效，重建新基线。",
+  "released_at": "2026-12-28T23:44:10+08:00",
+  "release_notes": "v0.3.1 M4 171-179F 3D原版道中与实机细节打磨：落地 1:1 原版 171-179F 3D道中地图/宝箱/陷阱/埋藏宝藏/转移石冢与10层爬塔闭环；接入全套 sqpack EXD 数值/同步强化公式表；替换全职业技能与恢复药为原版音效并移除无效按键提示音；1:1校准180F大漩涡特效尺寸并修复F5平移与读条转向/平A；修复「要从哪层开始进入？」为可选层数；提取并替换190F三只原版球形小爆弹(m0026)及190F小地图层数显示。",
   "shell_package": {
     "version": "0.3.0",
     "filename": "Deep-Dungeon-Sim-v0.3.0-win64.exe",
@@ -19,5 +19,24 @@
       "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.3.0/Deep-Dungeon-Sim-v0.3.0-win64.exe"
     ]
   },
-  "patches": []
+  "patches": [
+    {
+      "id": "patch_0.3.1",
+      "version": "0.3.1",
+      "min_shell_version": "0.3.0",
+      "max_shell_version": "",
+      "kind": "core",
+      "title": "171-179F 原版3D道中 / 原版音效 / 190F球形爆弹",
+      "size": 52659640,
+      "sha256": "9442df65e8a01cc534bae0a20468ce5f683bc52a0d125a3542a7ec2b2b248eea",
+      "filename": "patch_v0.3.1.pck",
+      "urls": [
+        "https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.3.1/patch_v0.3.1.pck",
+        "https://edgeone.gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.3.1/patch_v0.3.1.pck",
+        "https://gh-proxy.com/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.3.1/patch_v0.3.1.pck",
+        "https://gh-proxy.org/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.3.1/patch_v0.3.1.pck",
+        "https://ghproxy.net/https://github.com/610263716-cell/Deep-Dungeon-Sim-Releases/releases/download/v0.3.1/patch_v0.3.1.pck"
+      ]
+    }
+  ]
 }
